@@ -2,6 +2,15 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+.idea/
+.vscode/
+
+*.class
+*.log
+
+build/
+out/
+
 
 ### Eclipse ###
 .apt_generated
